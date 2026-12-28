@@ -1,0 +1,5 @@
+/target/
+/BlueFairy.app/
+/dist/
+/AppIcon.iconset/
+.DS_Store

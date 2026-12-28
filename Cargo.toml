@@ -1,0 +1,21 @@
+[package]
+name = "blue-fairy"
+version = "1.3.0"
+edition = "2021"
+description = "Minimal macOS menu bar Bluetooth battery monitor and one-click AirPods switcher"
+license = "MIT"
+
+[lib]
+name = "blue_fairy"
+path = "src/lib.rs"
+
+[[bin]]
+name = "blue-fairy"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
